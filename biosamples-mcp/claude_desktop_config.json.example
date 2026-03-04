@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "demo-mcp": {
+      "command": "uv",
+      "args": ["run", "python", "server.py"],
+      "cwd": "/absolute/path/to/demo-mcp",
+      "env": {
+        "BIOSAMPLES_API_URL": "https://www.ebi.ac.uk/biosamples",
+        "BIOSAMPLES_SCHEMA_STORE_URL": "https://www.ebi.ac.uk/biosamples/schema/store"
+      }
+    }
+  }
+}
